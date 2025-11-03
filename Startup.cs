@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using DotNetEnv;
 using HelpersNetwork.Data;
 using HelpersNetwork.Logging;
 using HelpersNetwork.Models;
@@ -26,6 +27,7 @@ namespace HelpersNetwork
 {
     public class Startup
     {
+        
         public Startup(IConfiguration configuration)
         {
             Configuration = configuration;
@@ -37,6 +39,7 @@ namespace HelpersNetwork
         [Obsolete]
         public void ConfigureServices(IServiceCollection services)
         {
+            Env.Load();
 
             //services.AddDbContext<HelpersNetworkDbContext>(options =>
             //options.UseSqlServer(Configuration.GetConnectionString("HelpersNetworkContextConnection")));
