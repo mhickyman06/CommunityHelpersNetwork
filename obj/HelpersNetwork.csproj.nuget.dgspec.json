@@ -1,35 +1,32 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\HI\\Documents\\HelpersNetwork\\HelpersNetwork.csproj": {}
+    "C:\\Users\\USER\\Documents\\CommunityHelpersNetwork\\HelpersNetwork.csproj": {}
   },
   "projects": {
-    "C:\\Users\\HI\\Documents\\HelpersNetwork\\HelpersNetwork.csproj": {
+    "C:\\Users\\USER\\Documents\\CommunityHelpersNetwork\\HelpersNetwork.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\HI\\Documents\\HelpersNetwork\\HelpersNetwork.csproj",
+        "projectUniqueName": "C:\\Users\\USER\\Documents\\CommunityHelpersNetwork\\HelpersNetwork.csproj",
         "projectName": "HelpersNetwork",
-        "projectPath": "C:\\Users\\HI\\Documents\\HelpersNetwork\\HelpersNetwork.csproj",
-        "packagesPath": "C:\\Users\\HI\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\HI\\Documents\\HelpersNetwork\\obj\\",
+        "projectPath": "C:\\Users\\USER\\Documents\\CommunityHelpersNetwork\\HelpersNetwork.csproj",
+        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\USER\\Documents\\CommunityHelpersNetwork\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Microsoft\\Xamarin\\NuGet\\"
-        ],
         "configFilePaths": [
-          "C:\\Users\\HI\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
-          "netcoreapp3.1"
+          "net9.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "netcoreapp3.1": {
-            "targetAlias": "netcoreapp3.1",
+          "net9.0": {
+            "targetAlias": "net9.0",
             "projectReferences": {}
           }
         },
@@ -37,23 +34,33 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
-        "netcoreapp3.1": {
-          "targetAlias": "netcoreapp3.1",
+        "net9.0": {
+          "targetAlias": "net9.0",
           "dependencies": {
+            "DotNetEnv": {
+              "target": "Package",
+              "version": "[3.1.1, )"
+            },
             "Google.Apis": {
               "target": "Package",
-              "version": "[1.52.0, )"
+              "version": "[1.72.0, )"
             },
             "Google.Apis.Gmail.v1": {
               "target": "Package",
-              "version": "[1.52.0.2356, )"
+              "version": "[1.70.0.3833, )"
             },
             "Google.Apis.YouTube.v3": {
               "target": "Package",
-              "version": "[1.52.0.2366, )"
+              "version": "[1.70.0.3847, )"
             },
             "Google.Apis.YouTubeAnalytics.v1": {
               "target": "Package",
@@ -61,33 +68,33 @@
             },
             "MailKit": {
               "target": "Package",
-              "version": "[2.13.0, )"
+              "version": "[4.14.1, )"
             },
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[3.1.7, )"
+              "version": "[9.0.10, )"
             },
             "Microsoft.AspNetCore.Identity.UI": {
               "target": "Package",
-              "version": "[3.1.7, )"
+              "version": "[9.0.10, )"
             },
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[3.1.7, )"
+              "version": "[9.0.10, )"
             },
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
-              "version": "[3.1.7, )"
+              "version": "[9.0.10, )"
             },
             "Microsoft.EntityFrameworkCore.Sqlite": {
               "target": "Package",
-              "version": "[3.1.6, )"
+              "version": "[9.0.10, )"
             },
             "Microsoft.EntityFrameworkCore.Tools": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[3.1.7, )"
+              "version": "[9.0.10, )"
             },
             "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
               "target": "Package",
@@ -95,19 +102,19 @@
             },
             "NETCore.MailKit": {
               "target": "Package",
-              "version": "[2.0.3, )"
+              "version": "[2.1.0, )"
             },
             "NLog.Web.AspNetCore": {
               "target": "Package",
-              "version": "[4.12.0, )"
+              "version": "[6.0.5, )"
             },
             "ReflectionIT.Mvc.Paging": {
               "target": "Package",
-              "version": "[3.0.0, )"
+              "version": "[8.0.0, )"
             },
             "iTextSharp": {
               "target": "Package",
-              "version": "[5.5.13.2, )"
+              "version": "[5.5.13.3, )"
             }
           },
           "imports": [
@@ -116,20 +123,11 @@
             "net47",
             "net471",
             "net472",
-            "net48"
+            "net48",
+            "net481"
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[3.1.10, 3.1.10]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Host.win-x64",
-              "version": "[3.1.12, 3.1.12]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -138,7 +136,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.100-preview.3.21202.5\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
